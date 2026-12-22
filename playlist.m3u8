@@ -1,287 +1,287 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 4K
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 4K
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648352&extension=ts&play_token=QjfdvhF9B4
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT HIGHLIGHTS FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT HIGHLIGHTS FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1891&extension=ts&play_token=bM0hZeY93E
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT HIGHLIGHTS HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT HIGHLIGHTS HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671498&extension=ts&play_token=bh6AwiuzWS
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174426&extension=ts&play_token=GYt8EtLGL8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 1 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 1 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1890&extension=ts&play_token=7xMSPVrSQO
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 1 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 1 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671508&extension=ts&play_token=HD3AVPd24R
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 2 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174427&extension=ts&play_token=SyFrIASGH3
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 2 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 2 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1889&extension=ts&play_token=1iZl8Zeeq3
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 2 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 2 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671509&extension=ts&play_token=q8sQVRPXrE
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 3 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 3 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174428&extension=ts&play_token=PsMNk3qQFB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 3 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 3 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1888&extension=ts&play_token=4JbBNUHRIs
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 3 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 3 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671510&extension=ts&play_token=gmw7IsQOvv
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 4 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 4 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174429&extension=ts&play_token=dVmQWZFeOo
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 4 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 4 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1887&extension=ts&play_token=o9Obzgvzrm
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 4 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 4 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671511&extension=ts&play_token=Ao6SN8z2N5
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 5 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 5 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174430&extension=ts&play_token=PxX5W8RKtX
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 5 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 5 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1886&extension=ts&play_token=uWJnLFAcWY
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 5 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 5 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671512&extension=ts&play_token=SA4rZLIcHM
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 6 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 6 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174265&extension=ts&play_token=dpOHdk9ot8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 6 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 6 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1885&extension=ts&play_token=pGPp7jrBup
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 6 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 6 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671513&extension=ts&play_token=KT4D0qZ7PF
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 7 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 7 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174264&extension=ts&play_token=LyXjOnQO2t
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 7 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 7 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1884&extension=ts&play_token=WftOiBsS20
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 8 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 8 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174263&extension=ts&play_token=seG4obMAoe
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 8 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 8 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1883&extension=ts&play_token=OaseEgAxSq
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 9 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 9 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1882&extension=ts&play_token=nrNXTbh6YK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 9 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT 9 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671507&extension=ts&play_token=7lIpjC6PKE
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT SL PASS PANATHINAIKOS FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT SL PASS PANATHINAIKOS FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699599&extension=ts&play_token=2ddkqx1prX
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Panathinaikos_F.C._logo.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT SL PANATHINAIKOS PASS HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Panathinaikos_F.C._logo.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT SL PANATHINAIKOS PASS HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=242084&extension=ts&play_token=ag6v8e0YMJ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT SL PASS OLYMPIAKOS FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT SL PASS OLYMPIAKOS FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699598&extension=ts&play_token=PYZ80LGQss
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT SL PASS OLYMPIAKOS HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT SL PASS OLYMPIAKOS HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=242085&extension=ts&play_token=S55WODSfVr
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT SL PASS AEK FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Olympiacos_FC_logo.svg.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT SL PASS AEK FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699597&extension=ts&play_token=lqICaBDJQw
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/AEKPASS.png" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT SL PASS AEK HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/AEKPASS.png" group-title="Греция спорт",┃GR┃ COSMOTE SPORT SL PASS AEK HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=242086&extension=ts&play_token=3ut81RkzJo
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT1_logo_(2015).svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT1_logo_(2015).svg.png" group-title="Греция общие",┃GR┃ EPT 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=670952&extension=ts&play_token=cpmrMFtxId
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT1_logo_(2015).svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 1 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT1_logo_(2015).svg.png" group-title="Греция общие",┃GR┃ EPT 1 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671261&extension=ts&play_token=PiJw5krasG
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT1_logo_(2015).svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 1 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT1_logo_(2015).svg.png" group-title="Греция общие",┃GR┃ EPT 1 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671405&extension=ts&play_token=EA2TTflHEG
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 2 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="Греция общие",┃GR┃ EPT 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671353&extension=ts&play_token=gsIdmF4KO9
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 2 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="Греция общие",┃GR┃ EPT 2 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671260&extension=ts&play_token=jrpYoh2DKM
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 2 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="Греция общие",┃GR┃ EPT 2 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671406&extension=ts&play_token=CUrj2yCmaV
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPT3.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 3 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPT3.png" group-title="Греция общие",┃GR┃ EPT 3 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671352&extension=ts&play_token=CC02h6WmeV
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPT3.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 3 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPT3.png" group-title="Греция общие",┃GR┃ EPT 3 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671259&extension=ts&play_token=YAhBQ0xu7D
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPT3.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT 3 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPT3.png" group-title="Греция общие",┃GR┃ EPT 3 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671407&extension=ts&play_token=RHgHjlqmXp
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPTNEWS.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT NEWS FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPTNEWS.png" group-title="Греция общие",┃GR┃ EPT NEWS FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671351&extension=ts&play_token=g41FCCWvbO
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPTNEWS.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT NEWS SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EPTNEWS.png" group-title="Греция общие",┃GR┃ EPT NEWS SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699595&extension=ts&play_token=5x0IXznRx4
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ERT_World.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EPT WORLD FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ERT_World.png" group-title="Греция общие",┃GR┃ EPT WORLD FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671349&extension=ts&play_token=qSxYz7a5uP
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1+.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ ANT 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1+.png" group-title="Греция общие",┃GR┃ ANT 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=194797&extension=ts&play_token=rJL4SzTzHn
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ ANT 1 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="Греция общие",┃GR┃ ANT 1 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671255&extension=ts&play_token=eBdgXGDecM
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ ANT 1 SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="Греция общие",┃GR┃ ANT 1 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671408&extension=ts&play_token=4l2vZDG2Xk
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Alpha_HD.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ ALPHA FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Alpha_HD.png" group-title="Греция общие",┃GR┃ ALPHA FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=194714&extension=ts&play_token=8VjoGpl86i
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Alpha_HD.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ ALPHA HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Alpha_HD.png" group-title="Греция общие",┃GR┃ ALPHA HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671251&extension=ts&play_token=VFqcvDhDSB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Alpha_HD.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ ALPHA SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Alpha_HD.png" group-title="Греция общие",┃GR┃ ALPHA SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671409&extension=ts&play_token=Y28Q5fFx1S
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Star-tv_greece.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ STAR FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Star-tv_greece.png" group-title="Греция общие",┃GR┃ STAR FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671348&extension=ts&play_token=eZD5kH4gSi
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Star-tv_greece.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ STAR HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Star-tv_greece.png" group-title="Греция общие",┃GR┃ STAR HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671249&extension=ts&play_token=83I01t0MlN
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Star-tv_greece.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ STAR SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Star-tv_greece.png" group-title="Греция общие",┃GR┃ STAR SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671410&extension=ts&play_token=wXGHxiRvVl
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Skai_TV_logo.svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ SKAI FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Skai_TV_logo.svg.png" group-title="Греция общие",┃GR┃ SKAI FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=194715&extension=ts&play_token=hg0tiYXqyS
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Skai_TV_logo.svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ SKAI HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Skai_TV_logo.svg.png" group-title="Греция общие",┃GR┃ SKAI HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671248&extension=ts&play_token=77gXbP9jYm
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Skai_TV_logo.svg.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ SKAI SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Skai_TV_logo.svg.png" group-title="Греция общие",┃GR┃ SKAI SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671411&extension=ts&play_token=lztcBbIeuF
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ MEGA FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="Греция общие",┃GR┃ MEGA FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671347&extension=ts&play_token=f3Fypr7UqK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ MEGA HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="Греция общие",┃GR┃ MEGA HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671247&extension=ts&play_token=NS1MYiBguq
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ MEGA SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="Греция общие",┃GR┃ MEGA SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671412&extension=ts&play_token=nRTreGFWc6
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Open_Beyond_29.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ OPEN BEYOND FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Open_Beyond_29.png" group-title="Греция общие",┃GR┃ OPEN BEYOND FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671346&extension=ts&play_token=DmTtKFPqeO
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Open_Beyond_29.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ OPEN BEYOND HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Open_Beyond_29.png" group-title="Греция общие",┃GR┃ OPEN BEYOND HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671246&extension=ts&play_token=rq1sJ7kATj
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Open_Beyond_29.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ OPEN BEYOND SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Open_Beyond_29.png" group-title="Греция общие",┃GR┃ OPEN BEYOND SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671413&extension=ts&play_token=ROhiqfZf58
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/MAKEDONIA.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ MAKEDONIA TV FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/MAKEDONIA.png" group-title="Греция общие",┃GR┃ MAKEDONIA TV FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671345&extension=ts&play_token=RndKCuSnyb
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/MAKEDONIA.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ MAKEDONIA TV HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/MAKEDONIA.png" group-title="Греция общие",┃GR┃ MAKEDONIA TV HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671245&extension=ts&play_token=iOtBKqY6vt
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/MAKEDONIA.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ MAKEDONIA TV SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/MAKEDONIA.png" group-title="Греция общие",┃GR┃ MAKEDONIA TV SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671414&extension=ts&play_token=tKCbsKD4ao
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ MEGA NEWS HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/mega.png" group-title="Греция общие",┃GR┃ MEGA NEWS HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1161477&extension=ts&play_token=bPnjt1Qqdz
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EURONEWS.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ EURONEWS GREEK HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EURONEWS.png" group-title="Греция общие",┃GR┃ EURONEWS GREEK HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671244&extension=ts&play_token=dIjeuThhD2
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/GENERAL  ΓΕΝΙΚΑ/ΒΟΥΛΗ ΤV 4K.png" group-title="┃GR┃ GENERAL | ΓΕΝΙΚΑ",┃GR┃ ΒΟΥΛΗ ΤV 4K
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/GENERAL  ΓΕΝΙΚΑ/ΒΟΥΛΗ ΤV 4K.png" group-title="Греция общие",┃GR┃ ΒΟΥΛΗ ΤV 4K
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699593&extension=ts&play_token=5j6ixemBzO
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/USA/Boomerang_2014_logo.svg.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ CARTOONITO FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/USA/Boomerang_2014_logo.svg.png" group-title="Греция общие",┃GR┃ CARTOONITO FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=724036&extension=ts&play_token=Uvw19MbyzQ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Disney_Channel_2022.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ DISNEY CHANNEL SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Disney_Channel_2022.png" group-title="Греция общие",┃GR┃ DISNEY CHANNEL SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671268&extension=ts&play_token=PH8P1rhFXd
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Disney_Junior_Logo_2020.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ DISNEY JUNIOR SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Disney_Junior_Logo_2020.png" group-title="Греция общие",┃GR┃ DISNEY JUNIOR SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671267&extension=ts&play_token=fNsPaxQqqj
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/nickelodeon-logo.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ KEEDOO SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/nickelodeon-logo.png" group-title="Греция общие",┃GR┃ KEEDOO SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671266&extension=ts&play_token=S4ioeRsXi0
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/BabyTV.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ BABY TV SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/BabyTV.png" group-title="Греция общие",┃GR┃ BABY TV SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671265&extension=ts&play_token=g2iYRIVY7u
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/DUCKTVHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ DUCK TV SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/DUCKTVHD.png" group-title="Греция общие",┃GR┃ DUCK TV SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699930&extension=ts&play_token=FWdfld6W73
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/SMILE.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ SMILE SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/SMILE.png" group-title="Греция общие",┃GR┃ SMILE SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=671288&extension=ts&play_token=QXFiKx2kgR
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/KIDS  ΠΑΙAΙΚΑ/IDJ KIDS HD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ IDJ KIDS HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/KIDS  ΠΑΙAΙΚΑ/IDJ KIDS HD.png" group-title="Греция общие",┃GR┃ IDJ KIDS HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=866629&extension=ts&play_token=weCqZBGsCq
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/KIDS  ΠΑΙAΙΚΑ/ERT KIDS HD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ERT KIDS FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/KIDS  ΠΑΙAΙΚΑ/ERT KIDS HD.png" group-title="Греция общие",┃GR┃ ERT KIDS FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=779489&extension=ts&play_token=OxTUp3rfxU
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/CosmOTECINEMA.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ CINE KIDS 2
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/CosmOTECINEMA.png" group-title="Греция общие",┃GR┃ CINE KIDS 2
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=712898&extension=ts&play_token=hW46ol6oGb
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/CosmOTECINEMA.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ CINE KIDS 3
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/CosmOTECINEMA.png" group-title="Греция общие",┃GR┃ CINE KIDS 3
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=712899&extension=ts&play_token=rQBu1yARjV
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/KIDS  ΠΑΙAΙΚΑ/DA VINCI HD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ DA VINCI HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/KIDS  ΠΑΙAΙΚΑ/DA VINCI HD.png" group-title="Греция общие",┃GR┃ DA VINCI HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=866628&extension=ts&play_token=be6HTq3hkl
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS BARBIE
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS BARBIE
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=849333&extension=ts&play_token=K4PWityfuU
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS CARS ON THE ROAD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS CARS ON THE ROAD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848506&extension=ts&play_token=4HUpzKaSWB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS COCOMELON
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS COCOMELON
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848508&extension=ts&play_token=ypSwZvpf4p
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS DISNEY
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS DISNEY
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848509&extension=ts&play_token=AVUXzcg6ZQ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS GO DOG GO!
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS GO DOG GO!
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848510&extension=ts&play_token=XForbwnQGQ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS HOTEL TRANSYLVANIA
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS HOTEL TRANSYLVANIA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848511&extension=ts&play_token=I0M72vhUg4
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS ICE AGE
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS ICE AGE
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=849332&extension=ts&play_token=dpYya7TavB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS KIYA & KIMOJA HEROES
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS KIYA & KIMOJA HEROES
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848854&extension=ts&play_token=CgBQoc1YsK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS KUNG FU PANDA
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS KUNG FU PANDA
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848512&extension=ts&play_token=tl5pKEvnIt
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS MARVELS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS MARVELS
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848856&extension=ts&play_token=ozrYQwwQ9X
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS POWERPUFF GIRLS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS POWERPUFF GIRLS
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848857&extension=ts&play_token=ccQxvCJNql
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS SMURFS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS SMURFS
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848858&extension=ts&play_token=m3huzZEl4X
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS UNICORN ACADEMY
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS UNICORN ACADEMY
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848859&extension=ts&play_token=nqskN1LR11
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS ZOOTROPOLIS
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS ZOOTROPOLIS
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=849331&extension=ts&play_token=yoo6AYfAzv
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="┃GR┃ KIDS | ΠΑΙΔΙΚΑ",┃GR┃ ZONE+ KIDS Ο ΤΡΙΓΩΝΟΨΑΡΟΎΛΗΣ ΣΕ ΘΑΛΑΣΣΟΠΕΡΙΠΈΤΕΙΕΣ
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ZONEPLUSHD.png" group-title="Греция общие",┃GR┃ ZONE+ KIDS Ο ΤΡΙΓΩΝΟΨΑΡΟΎΛΗΣ ΣΕ ΘΑΛΑΣΣΟΠΕΡΙΠΈΤΕΙΕΣ
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=848860&extension=ts&play_token=qD3LHwwIpV
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_News_V2021.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS NEWS FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_News_V2021.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS NEWS FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1880&extension=ts&play_token=VqgqGerNSY
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_News_V2021.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORT NEWS HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_News_V2021.png" group-title="Греция спорт",┃GR┃ NOVA SPORT NEWS HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174431&extension=ts&play_token=d6ow94uLYy
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_Prime_V2021.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS PRIME FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_Prime_V2021.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS PRIME FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1142146&extension=ts&play_token=YIvsmTfViu
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_Prime_V2021.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS PRIME HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Nova_Sports_Prime_V2021.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS PRIME HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1874&extension=ts&play_token=cCY71HjfRG
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS PRIME SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS PRIME SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648351&extension=ts&play_token=DosD74hqxx
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/NOVASPORTSSTART.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS START FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/NOVASPORTSSTART.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS START FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=56829&extension=ts&play_token=3N9VWdWWqm
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/NOVASPORTSSTART.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS START HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/NOVASPORTSSTART.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS START HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174254&extension=ts&play_token=lN4Crp39hi
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS START SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS START SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648350&extension=ts&play_token=PlVzRWhFbP
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS PREMIER LEAGUE FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS PREMIER LEAGUE FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1879&extension=ts&play_token=j7m1D11QHz
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS PREMIER LEAGUE HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS PREMIER LEAGUE HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=663683&extension=ts&play_token=Kfhs2FyK4g
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS PREMIER LEAGUE SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS PREMIER LEAGUE SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648349&extension=ts&play_token=7K5PKNmmF1
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=173185&extension=ts&play_token=kPpLw72nVB
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 1 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 1 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=193070&extension=ts&play_token=6rUMq5OqZh
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 1 SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS 1 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648348&extension=ts&play_token=Jeqch7qmxR
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 2 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=173186&extension=ts&play_token=eAf0uzPyk8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 2 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 2 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1878&extension=ts&play_token=8LxHi7UDxC
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 2 SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS 2 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648347&extension=ts&play_token=gGzPJa8lyY
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 3 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 3 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174271&extension=ts&play_token=fylj5vYmLJ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 3 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 3 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1877&extension=ts&play_token=t3F64ej1qQ
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 3 SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS 3 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648346&extension=ts&play_token=WY7ecqbQid
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 4 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 4 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174272&extension=ts&play_token=TwRNlJxZVJ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 4 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 4 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1876&extension=ts&play_token=cujl8d37hx
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 4 SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS 4 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648345&extension=ts&play_token=nAeUPnRpV0
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 5 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 5 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1875&extension=ts&play_token=nkLZE8U2m6
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 5 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 5 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=193074&extension=ts&play_token=r4Xdf1cwQv
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 5 SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS 5 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648344&extension=ts&play_token=YqTj1kUwqO
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 6 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 6 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=174273&extension=ts&play_token=bEJDhAZBWC
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/NOVASPORTSSTART.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 6 HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/NOVASPORTSSTART.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS 6 HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699928&extension=ts&play_token=zOfBWdtEIP
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS 6 SD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ NOVA SPORTS 6 SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648343&extension=ts&play_token=qQ1KHsErdc
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS EXTRA 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS EXTRA 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=193071&extension=ts&play_token=HpMWH72D3N
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS EXTRA 2 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS EXTRA 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=193072&extension=ts&play_token=r3eJfI60kZ
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS EXTRA 3 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS EXTRA 3 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=193073&extension=ts&play_token=IEMsWcsN5w
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="┃GR┃ SPORTS",┃GR┃ NOVA SPORTS EXTRA 4 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/Novasports21.png" group-title="Греция спорт",┃GR┃ NOVA SPORTS EXTRA 4 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=724019&extension=ts&play_token=nskJliZ9sq
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1+.png" group-title="┃GR┃ SPORTS",┃GR┃ ANT1+ SPORTS 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1+.png" group-title="Греция спорт",┃GR┃ ANT1+ SPORTS 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=253995&extension=ts&play_token=QMB25447iW
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ ANT1+ SPORTS 2 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="Греция спорт",┃GR┃ ANT1+ SPORTS 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=697964&extension=ts&play_token=NRY81wgQCK
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ ANT1+ SPORTS 3 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="Греция спорт",┃GR┃ ANT1+ SPORTS 3 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=697963&extension=ts&play_token=uCrMmb8P8M
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ FIGHT NETWORK FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="Греция спорт",┃GR┃ FIGHT NETWORK FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=987467&extension=ts&play_token=HmviBfpruW
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="┃GR┃ SPORTS",┃GR┃ PADELTIME TV FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="Греция спорт",┃GR┃ PADELTIME TV FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=987468&extension=ts&play_token=RGhJOTr5BF
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/SPORTPLUS.png" group-title="┃GR┃ SPORTS",┃GR┃ SPORT PLUS HD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/SPORTPLUS.png" group-title="Греция спорт",┃GR┃ SPORT PLUS HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=663269&extension=ts&play_token=dTr3HxYPbl
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EUROSPORT.png" group-title="┃GR┃ SPORTS",┃GR┃ EUROSPORT 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EUROSPORT.png" group-title="Греция спорт",┃GR┃ EUROSPORT 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=173188&extension=ts&play_token=6tiy46xoUP
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EUROSPORT.png" group-title="┃GR┃ SPORTS",┃GR┃ EUROSPORT 2 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/EUROSPORT.png" group-title="Греция спорт",┃GR┃ EUROSPORT 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=173189&extension=ts&play_token=LU6IWoD7Ct
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/MOTORVISIONTVHD.png" group-title="┃GR┃ SPORTS",┃GR┃ MOTORVISION FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/MOTORVISIONTVHD.png" group-title="Греция спорт",┃GR┃ MOTORVISION FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699601&extension=ts&play_token=RS1JfZ74kp
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/CZECHREPUBLIC/Extreme_Sports_Channel.png" group-title="┃GR┃ SPORTS",┃GR┃ EXTREME SPORT SD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/CZECHREPUBLIC/Extreme_Sports_Channel.png" group-title="Греция спорт",┃GR┃ EXTREME SPORT SD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699602&extension=ts&play_token=0b6zvJKSdF
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="┃GR┃ SPORTS",┃GR┃ EPT SPORTS 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="Греция спорт",┃GR┃ EPT SPORTS 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699604&extension=ts&play_token=P9rl2LibfM
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="┃GR┃ SPORTS",┃GR┃ EPT SPORTS 2 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="Греция спорт",┃GR┃ EPT SPORTS 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=699605&extension=ts&play_token=yxZwAd53px
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="┃GR┃ SPORTS",┃GR┃ EPT SPORTS 3 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/2560px-EPT2_logo_(2015).svg.png" group-title="Греция спорт",┃GR┃ EPT SPORTS 3 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=866625&extension=ts&play_token=nQfGsu7Cz2
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ ERT SPORTS 4 FHD
+#EXTINF:-1 tvg-logo="" group-title="Греция спорт",┃GR┃ ERT SPORTS 4 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648353&extension=ts&play_token=GWEapuoTs6
