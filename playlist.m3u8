@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="┃GR┃ COSMOTE SPORTS",┃GR┃ COSMOTE SPORT 4K
+#EXTINF:-1 tvg-logo="" group-title="┃GR┃ SPORTS",┃GR┃ COSMOTE SPORT 4K
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1648352&extension=ts&play_token=QjfdvhF9B4
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/COSMOTETV.png" group-title="┃GR┃ COSMOTE SPORTS",┃GR┃ COSMOTE SPORT HIGHLIGHTS FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=1891&extension=ts&play_token=bM0hZeY93E
@@ -260,7 +260,7 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=724019&e
 
 
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1+.png" group-title="┃GR┃ SPORTS | ΑΘΛΗΤΙΚΑ",┃GR┃ ANT1+ SPORTS 1 FHD
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1+.png" group-title="┃GR┃ SPORTS | ┃GR┃ ANT1+ SPORTS 1 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=253995&extension=ts&play_token=QMB25447iW
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GREECE/ANT1_Greek_channel_logo.svg.png" group-title="┃GR┃ SPORTS | ΑΘΛΗΤΙΚΑ",┃GR┃ ANT1+ SPORTS 2 FHD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6F:53:A7&stream=697964&extension=ts&play_token=NRY81wgQCK
